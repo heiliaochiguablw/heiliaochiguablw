@@ -8,7 +8,7 @@
 
 - 🌐 主站地址： [blw66.com](https://blw66.com)
 - 🚪 备用入口： [911bla.com](https://911bla.com)
-- 🛰️ 免翻跳转： [911bb18.com](https://911bb18.com)
+- 🛰️ 免翻跳转： [911bb19.com](https://911bb19.com)
 - 📱 最新APP下载：https://www.omuuyrkp.cc/
 
 ---
